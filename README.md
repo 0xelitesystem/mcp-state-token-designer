@@ -80,3 +80,7 @@ This project is independent and unaffiliated. It is not associated with, endorse
 ## License
 
 MIT. Copyright (c) 2026 RBL Industries LLC.
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
